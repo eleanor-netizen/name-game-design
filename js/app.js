@@ -30,7 +30,7 @@
     scoreTotal: document.getElementById('score-total'),
     endRoundBtn: document.getElementById('end-round-btn'),
     submitForm: document.getElementById('submit-form'),
-    nameInput: document.getElementById('name-input'),
+    nameInput: document.getElementById('guess-input'),
     feedbackZone: document.getElementById('feedback-chip-zone'),
     roundList: document.getElementById('round-list'),
     usedCount: document.getElementById('used-count'),

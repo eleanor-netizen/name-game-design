@@ -355,7 +355,7 @@ h1 {
   max-width: 420px;
 }
 
-#name-input {
+#guess-input {
   width: 100%;
   font-size: 1.3rem;
   padding: 14px 16px;
@@ -366,7 +366,7 @@ h1 {
   transition: border-color 0.15s;
 }
 
-#name-input:focus { border-color: var(--accent); }
+#guess-input:focus { border-color: var(--accent); }
 
 #feedback-chip-zone {
   min-height: 50px;
